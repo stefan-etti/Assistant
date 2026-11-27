@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled C binaries & objects
+bin/*.dll
+bin/*.exe
+bin/*.lib
+bin/*.exp
+*.o
+*.obj
+
+# Local configs, logs, models
+logs/
+*.log
+.env
+models/

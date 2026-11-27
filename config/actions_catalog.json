@@ -1,0 +1,253 @@
+{
+  "chain_separators": [
+    " si ", " apoi ", " dupa aia ", " dupa care ", " pe urma ",
+    " and ", " then ", " after that ", " afterwards ", ","
+  ],
+
+  "phonetic_fixes": {
+    "spotifai": "spotify",
+    "spotifay": "spotify",
+    "spoti": "spotify",
+    "iutub": "youtube",
+    "iu tub": "youtube",
+    "gugal": "google",
+    "gugăl": "google",
+    "crom": "chrome",
+    "crome": "chrome",
+    "pauar sel": "powershell",
+    "powershel": "powershell",
+    "power shell": "powershell",
+    "bleandar": "blender",
+    "gud nots": "goodnotes",
+    "good notes": "goodnotes",
+    "code blocks": "codeblocks",
+    "cod blocks": "codeblocks",
+    "clip bord": "clipboard",
+    "clip board": "clipboard",
+    "tab ul": "tabul",
+    "tabs": "tab",
+    "secand": "second",
+    "clouz": "close",
+    "opăn": "open"
+  },
+
+  "laptop_apps": {
+    "spotify": { "process": "Spotify.exe", "launch": ["spotify:", "Spotify.exe"] },
+    "chrome": { "process": "chrome.exe", "launch": ["chrome.exe"] },
+    "google": { "process": "chrome.exe", "launch": ["https://www.google.com"] },
+    "browser": { "process": "chrome.exe", "launch": ["chrome.exe"] },
+    "edge": { "process": "msedge.exe", "launch": ["msedge.exe"] },
+    "discord": { "process": "Discord.exe", "launch": ["discord:", "Discord.exe"] },
+    "whatsapp": { "process": "WhatsApp.exe", "launch": ["whatsapp:", "WhatsApp.exe"] },
+    "teams": { "process": "ms-teams.exe", "launch": ["msteams:", "ms-teams.exe"] },
+    "blender": { "process": "blender.exe", "launch": ["blender.exe"] },
+    "codeblocks": { "process": "codeblocks.exe", "launch": ["codeblocks.exe"] },
+    "goodnotes": { "process": "Goodnotes.exe", "launch": ["Goodnotes.exe"] },
+    "onenote": { "process": "ONENOTE.EXE", "launch": ["onenote:", "ONENOTE.EXE"] },
+    "antigravity": { "process": "Antigravity.exe", "launch": ["Antigravity.exe"] },
+    "powershell": { "process": "WindowsTerminal.exe", "launch": ["wt.exe", "powershell.exe"] },
+    "terminal": { "process": "WindowsTerminal.exe", "launch": ["wt.exe", "powershell.exe"] },
+    "cmd": { "process": "cmd.exe", "launch": ["cmd.exe"] },
+    "obs": { "process": "obs64.exe", "launch": ["obs64.exe"] },
+    "obs studio": { "process": "obs64.exe", "launch": ["obs64.exe"] },
+    "armoury crate": { "process": "ArmouryCrate.exe", "launch": ["ArmouryCrate.exe"] },
+    "nvidia": { "process": "NVIDIA App.exe", "launch": ["NVIDIA App.exe"] },
+    "rainmeter": { "process": "Rainmeter.exe", "launch": ["Rainmeter.exe"] },
+    "snipping tool": { "process": "SnippingTool.exe", "launch": ["ms-screenclip:", "SnippingTool.exe"] },
+    "xbox game bar": { "process": "GameBar.exe", "launch": ["ms-gamebar:"] },
+    "explorer": { "process": "explorer.exe", "launch": ["explorer.exe"] },
+    "notepad": { "process": "notepad.exe", "launch": ["notepad.exe"] },
+    "calculator": { "process": "CalculatorApp.exe", "launch": ["calc.exe"] },
+    "task manager": { "process": "Taskmgr.exe", "launch": ["taskmgr.exe"] },
+    "settings": { "process": "SystemSettings.exe", "launch": ["ms-settings:"] }
+  },
+
+  "web_shortcuts": {
+    "youtube studio": "https://studio.youtube.com",
+    "studio": "https://studio.youtube.com",
+    "upload youtube": "https://www.youtube.com/upload",
+    "posteaza pe youtube": "https://www.youtube.com/upload",
+    "post on youtube": "https://www.youtube.com/upload",
+    "youtube analytics": "https://studio.youtube.com/channel/UC/analytics",
+    "youtube": "https://www.youtube.com",
+    "gemini": "https://gemini.google.com/app",
+    "chatgpt": "https://chatgpt.com",
+    "gmail": "https://mail.google.com",
+    "google drive": "https://drive.google.com",
+    "drive": "https://drive.google.com",
+    "github": "https://github.com",
+    "github assistant": "https://github.com/stefan-etti/Assistant",
+    "cursuri": "https://curs.upb.ro",
+    "moodle": "https://curs.upb.ro",
+    "emag": "https://www.emag.ro"
+  },
+
+  "web_searches": {
+    "search_verbs": ["cauta", "search", "look up", "find", "google"],
+    "engines": {
+      "google": {
+        "triggers": ["pe google", "in google", "google", "pe net", "on google"],
+        "url_template": "https://www.google.com/search?q={query}"
+      },
+      "youtube": {
+        "triggers": ["pe youtube", "in youtube", "youtube", "on youtube"],
+        "url_template": "https://www.youtube.com/results?search_query={query}"
+      },
+      "github": {
+        "triggers": ["pe github", "in github", "github", "on github"],
+        "url_template": "https://github.com/search?q={query}"
+      },
+      "drive": {
+        "triggers": ["pe drive", "in drive", "google drive", "on drive"],
+        "url_template": "https://drive.google.com/drive/search?q={query}"
+      },
+      "emag": {
+        "triggers": ["pe emag", "in emag", "emag", "on emag"],
+        "url_template": "https://www.emag.ro/search/{query}"
+      },
+      "wikipedia": {
+        "triggers": ["pe wikipedia", "wikipedia", "wiki", "on wikipedia"],
+        "url_template": "https://en.wikipedia.org/w/index.php?search={query}"
+      }
+    }
+  },
+
+  "browser_and_tabs": {
+    "ordinals": {
+      "1": ["primul", "prima", "unu", "1", "first", "one", "1st"],
+      "2": ["al doilea", "a doua", "doi", "doua", "2", "second", "two", "2nd"],
+      "3": ["al treilea", "a treia", "trei", "3", "third", "three", "3rd"],
+      "4": ["al patrulea", "a patra", "patru", "4", "fourth", "four", "4th"],
+      "5": ["al cincilea", "a cincea", "cinci", "5", "fifth", "five", "5th"],
+      "6": ["al saselea", "a sasea", "sase", "6", "sixth", "six", "6th"],
+      "7": ["al saptelea", "a saptea", "sapte", "7", "seventh", "seven", "7th"],
+      "8": ["al optulea", "a opta", "opt", "8", "eighth", "eight", "8th"],
+      "9": ["ultimul", "ultima", "noua", "9", "last", "ninth", "9th"]
+    },
+    "quick_commands": {
+      "next_tab": {
+        "phrases": ["tabul urmator", "schimba tabul", "alt tab in browser", "next tab", "switch tab", "change tab"],
+        "focus_browser": true,
+        "keys": ["CTRL", "TAB"]
+      },
+      "prev_tab": {
+        "phrases": ["tabul anterior", "tabul dinainte", "inapoi la tab", "previous tab", "prev tab", "back tab"],
+        "focus_browser": true,
+        "keys": ["CTRL", "SHIFT", "TAB"]
+      },
+      "close_current_tab": {
+        "phrases": ["inchide tabul", "inchide acest tab", "inchide tab", "close tab", "close this tab", "close current tab"],
+        "focus_browser": true,
+        "keys": ["CTRL", "W"]
+      },
+      "new_tab": {
+        "phrases": ["tab nou", "deschide un tab", "deschide tab nou", "new tab", "open new tab", "open a tab"],
+        "focus_browser": true,
+        "keys": ["CTRL", "T"]
+      },
+      "reopen_tab": {
+        "phrases": ["redeschide tabul", "tabul inchis", "adu inapoi tabul", "reopen tab", "restore tab", "undo close tab"],
+        "focus_browser": true,
+        "keys": ["CTRL", "SHIFT", "T"]
+      },
+      "refresh_page": {
+        "phrases": ["da refresh", "reincarca pagina", "refresh", "reload page", "reload"],
+        "focus_browser": true,
+        "keys": ["CTRL", "R"]
+      },
+      "address_bar": {
+        "phrases": ["bara de cautare", "bara de adrese", "focus url", "address bar", "search bar"],
+        "focus_browser": true,
+        "keys": ["CTRL", "L"]
+      }
+    }
+  },
+
+  "clipboard_and_terminal": {
+    "paste": {
+      "phrases": ["lipeste", "da paste", "lipeste din clipboard", "paste", "paste it", "paste from clipboard"],
+      "keys": ["CTRL", "V"]
+    },
+    "copy": {
+      "phrases": ["copiaza", "da copy", "copy", "copy this", "copy selection"],
+      "keys": ["CTRL", "C"]
+    },
+    "cut": {
+      "phrases": ["taie", "da cut", "cut", "cut selection"],
+      "keys": ["CTRL", "X"]
+    },
+    "select_all": {
+      "phrases": ["selecteaza tot", "select all"],
+      "keys": ["CTRL", "A"]
+    },
+    "press_enter": {
+      "phrases": ["apasa enter", "ruleaza", "executa", "press enter", "hit enter", "execute"],
+      "keys": ["ENTER"]
+    },
+    "clear_terminal": {
+      "phrases": ["curata terminalul", "clear terminal", "cls"],
+      "keys": ["CTRL", "L"]
+    }
+  },
+
+  "documents_and_reminders": {
+    "save_doc": ["salveaza documentul", "salveaza fisierul", "salveaza", "save document", "save file", "save"],
+    "save_as": ["salveaza ca", "save as"],
+    "new_doc": ["document nou", "fisier nou", "new document", "new file"],
+    "note_triggers": ["noteaza", "scrie o notita", "salveaza o notita", "take a note", "write a note", "note that"],
+    "delete_triggers": ["sterge documentul", "sterge fisierul", "sterge", "delete document", "delete file", "delete", "trash"],
+    "reminder_triggers": ["pune un reminder", "seteaza un reminder", "aminteste mi", "adu mi aminte", "set a reminder", "remind me", "reminder"],
+    "list_reminders": ["ce remindere am", "lista remindere", "list reminders", "my reminders", "show reminders"]
+  },
+
+  "power_and_system": {
+    "shutdown_now": ["inchide laptopul", "opreste laptopul", "inchide calculatorul", "close the laptop", "shut down", "shutdown laptop", "turn off laptop", "turn off pc"],
+    "sleep_now": ["pune laptopul pe sleep", "sleep laptop", "put laptop to sleep", "sleep mode"],
+    "restart_now": ["reporneste laptopul", "da restart", "restart laptop", "reboot"],
+    "lock_pc": ["blocheaza ecranul", "blocheaza laptopul", "lock screen", "lock pc", "lock laptop"],
+    "cancel_shutdown": ["anuleaza oprirea", "nu mai opri", "cancel shutdown", "abort shutdown"],
+    "ram_status": ["cata memorie ram am", "status ram", "verifica memoria", "how much ram", "memory usage", "ram status"],
+    "volume_up": ["da mai tare", "creste volumul", "mai tare", "volume up", "louder"],
+    "volume_down": ["da mai incet", "scade volumul", "mai incet", "volume down", "quieter"],
+    "volume_mute": ["mute", "fara sunet", "mut", "unmute"],
+    "media_play_pause": ["pune pauza", "continua muzica", "opreste muzica", "pause", "play", "pause music", "resume music"],
+    "media_next": ["melodia urmatoare", "schimba melodia", "next song", "next track", "skip"],
+    "media_prev": ["melodia anterioara", "inapoi la melodie", "previous song", "previous track"]
+  },
+
+  "workflows": {
+    "youtube_upload_mode": {
+      "phrases": ["posteaza un short", "incarca un video", "mod youtube", "post a short", "upload a video", "youtube upload mode", "easy post"],
+      "actions": [
+        { "type": "open_url", "target": "https://www.youtube.com/upload" },
+        { "type": "open_folder", "target": "%USERPROFILE%\\Videos" }
+      ]
+    },
+    "powershell_paste_run": {
+      "phrases": ["deschide powershell si lipeste", "open powershell and paste from clipboard", "open powershell and paste"],
+      "actions": [
+        { "type": "open_app_focus", "target": "powershell" },
+        { "type": "wait", "seconds": 1.2 },
+        { "type": "hotkey", "keys": ["CTRL", "V"] }
+      ]
+    },
+    "powershell_paste_execute": {
+      "phrases": ["ruleaza din clipboard in powershell", "open powershell paste and run", "run clipboard in powershell"],
+      "actions": [
+        { "type": "open_app_focus", "target": "powershell" },
+        { "type": "wait", "seconds": 1.2 },
+        { "type": "hotkey", "keys": ["CTRL", "V"] },
+        { "type": "hotkey", "keys": ["ENTER"] }
+      ]
+    },
+    "study_mode": {
+      "phrases": ["mod studiu", "vreau sa invat", "study mode", "focus mode"],
+      "actions": [
+        { "type": "close_app", "target": "spotify" },
+        { "type": "close_app", "target": "discord" },
+        { "type": "open_url_focus", "target": "https://gemini.google.com/app" },
+        { "type": "open_url_focus", "target": "https://curs.upb.ro" }
+      ]
+    }
+  }
+}
